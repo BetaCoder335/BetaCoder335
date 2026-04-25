@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Yash Yadav 👋</h1>
+<h1 align="center">Hey, I'm Yash Yadav</h1>
 
 <h3 align="center">Software Engineer & CS Undergrad at SICSR, Pune (2023–2027)</h3>
 
@@ -17,25 +17,25 @@
 
 <hr/>
 
-## 💫 About Me
+## About Me
 
-**🎓 Education:** CGPA 8.10
+**Education:** CGPA 8.10
 
-**💻 What I work with:**
+**What I work with:**
 - **Frontend** — React.js, Next.js, TypeScript, Figma
 - **Backend & Data** — Python, SQL, Java
 - **AI/ML** — Prompt Engineering, Deep Learning, Data Analysis
 
-**🚀 A few things I've built:**
-- 🌾 **KrishiLens** — AI-powered smart farming assistant with crop image analysis & multilingual support.
-- ⏳ **Seira** — AI productivity app with focus tracking, Pomodoro timer & calendar integration.
-- 📈 **FinFusion** — Hybrid deep learning model for financial trend prediction.
+**A few things I've built:**
+- **KrishiLens** — AI-powered smart farming assistant with crop image analysis & multilingual support.
+- **Seira** — AI productivity app with focus tracking, Pomodoro timer & calendar integration.
+- **FinFusion** — Hybrid deep learning model for financial trend prediction.
 
-🏆 **Hackathon Winner** — Smart India Internal Hackathon 2025, SICSR
+**Hackathon Winner** — Smart India Internal Hackathon 2025, SICSR
 
 <hr/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -67,7 +67,7 @@
 
 <hr/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=BetaCoder335&theme=merko&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
@@ -79,7 +79,7 @@
 <hr/>
 
 <div align="center">
-  <h3>✍️ Random Dev Quote</h3>
+  <h3>Random Dev Quote</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko" alt="Dev Quote" />
 </div>
 
